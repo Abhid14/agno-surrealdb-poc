@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "SurrealDB": {
+      "command": "./start-surrealdb-mcp.sh",
+      "args": []
+    }
+  }
+}
